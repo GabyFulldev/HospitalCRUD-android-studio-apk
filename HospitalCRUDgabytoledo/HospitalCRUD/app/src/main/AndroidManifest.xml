@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.hospitalcrud">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.HospitalCRUD"
+        tools:targetApi="31">
+
+
+        <activity android:name=".LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+
+        <activity android:name=".RegistroActivity" />
+        <activity android:name=".RegistroPacienteActivity" />
+        <activity android:name=".DoctorMenuActivity" />
+        <activity android:name=".AltaPacienteActivity" />
+        <activity android:name=".ListaPacientesActivity" />
+        <activity android:name=".EditarPacienteActivity" />
+        <activity android:name=".FichaPacienteActivity" />
+        <activity android:name=".AgregarEventoActivity" />
+        <activity android:name=".AgregarTurnoActivity" />
+        <activity android:name=".EditarTurnoActivity" />
+        <activity android:name=".EditarEventoActivity" />
+        <activity android:name=".SeleccionarEventoActivity" />
+
+    </application>
+
+</manifest>
