@@ -8,7 +8,7 @@ Aplicación Android desarrollada en **Java** que permite administrar pacientes m
 
 ### Pantalla 1
 
-![Screen 1](HospitalCRUDgabytoledo/screen1.jpg)
+![Screen 1](HospitalCRUDgabytoledo/HospitalCRUD/screen1.jpg)
 
 ### Pantalla 2
 
